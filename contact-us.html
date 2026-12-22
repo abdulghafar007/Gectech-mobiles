@@ -17,11 +17,14 @@
   <a href="contact-us.html">Contact</a>
 </div>
 </div>
-<div class="frm">
-  <input type="text" placeholder="Full Name" class="nam1">
-  <input type="email" class="nam1"
+<form class="frm" action="https://formsubmit.co/muritalaabdulghafar@gmail.com" method="POST">
+  <input type="hidden" name="_subject" value="New Gectech contact message">
+  <input type="hidden" name="_template" value="table">
+  <input type="text" name="name" placeholder="Full Name" class="nam1" required>
+  <input type="email" name="email" required class="nam1"
    placeholder="E-mail"><br>
-<textarea name="details" id="text" placeholder="Description"></textarea>
-</div>
+<textarea name="details" required id="text" placeholder="Description"></textarea>
+  <button type="submit" class="btn">Send</button>
+</form>
 </body>
 </html>

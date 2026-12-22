@@ -334,6 +334,16 @@ input::placeholder {
   .frm input {
   text-align: center;
   }
+  .frm .btn {
+    align-self: center;
+    padding: 1em 4em;
+    color: black;
+    background-color: rgba(252, 178, 43, 0.932);
+  }
+  .frm .btn:hover {
+    padding: 1em 4em;
+    color: white;
+  }
   #text {
     padding: 10px 20px;
     height: 100px;
