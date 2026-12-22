@@ -295,7 +295,7 @@ input::placeholder {
       rgba(0, 0, 0, 0.55),
       rgba(0, 0, 0, 0.55)
      ),
-    url(images/bg\ image.jpg);
+    url("../images/bg%20image.jpg");
     background-position: center;
     background-repeat: no-repeat;
     padding: 300px 10px;
@@ -342,3 +342,26 @@ input::placeholder {
     text-align: start;
     font-size: 18px;
   }
+
+/* Phones and small tablets */
+@media (max-width: 800px) {
+  *, *::before, *::after { box-sizing: border-box; }
+  html body { padding-top: 0; height: auto; }
+  .first { position: static; flex-direction: column; gap: 10px; border-radius: 20px; }
+  .sec1 { flex-wrap: wrap; justify-content: center; }
+  .sec1 a { margin: 0; }
+  .sec2 { padding-left: 0; }
+  .sec3 { justify-content: center; }
+  h1 { font-size: 2rem; }
+  h2 { font-size: 2.4rem; -webkit-text-stroke-width: 1px; }
+  .body { padding-bottom: 120px; }
+  .div-style { position: static; border-radius: 20px; }
+  .anch { display: flex; flex-wrap: wrap; justify-content: center; }
+  .anch a { padding: 0.5em 0.8em; }
+  .frm input, #text { width: 100%; padding-left: 10px; padding-right: 10px; }
+}
+@media (max-width: 800px) {
+  body.conts { display: flex; flex-direction: column; gap: 10px; }
+  .conts .div-style { order: -1; }
+  .conts h1 { margin: 0.5em; }
+}

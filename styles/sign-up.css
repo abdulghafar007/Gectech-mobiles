@@ -113,3 +113,14 @@ img {
   min-width: 5rem;
   max-width: 10rem; 
   }
+/* Phones */
+@media (max-width: 600px) {
+  *, *::before, *::after { box-sizing: border-box; }
+  .signup { margin: 1em 0; min-width: 0; padding: 30px 14px; }
+  label { grid-template-columns: 100%; }
+  label input, .phone-no input { width: 100%; min-width: 0; padding: 1.2em 10px !important; }
+  .phone-no > div:first-child { display: flex; gap: 8px; }
+  .phone-no select { flex: none; }
+  .btn, .btn:hover { width: 100%; padding: 1.2em 1em; }
+  .forg { flex-wrap: wrap; gap: 8px; }
+}
