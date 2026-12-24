@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Login</title>
+  <link rel="stylesheet" href="styles/sign-up.css">
+</head>
+<body>
+<div class="signup">
+  <div class="logo">
+    <img src="images/Gectech logo.png" alt="">
+     <label style="font-size: 30px; 
+  color: rgb(14, 250, 113); 
+  text-align: end;
+  ">LOGIN</label>
+  </div>
+  <form id="start" data-mode="login">
+    <input class="code" required type="email" name="email" placeholder="E-Mail">
+    <button class="btn" type="submit">Send code</button>
+  </form>
+  <p id="msg" role="status"></p>
+  <form id="verify" hidden>
+    <input class="code" name="code" required inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6,10}" placeholder="Enter code">
+    <button class="btn" type="submit">Verify</button>
+    <button class="resend" type="button" id="resend">Send a new code</button>
+  </form>
+    <div class="forg">
+    <p class="act">New to Gectech?</p>
+    <a href="sign-up.html" class="logi">Sign up here</a>
+    </div>
+</div>
+<script src="auth.js"></script>
+</body>
+</html>

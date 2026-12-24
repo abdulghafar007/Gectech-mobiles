@@ -8,9 +8,6 @@
   <link rel="stylesheet" href="styles/sign-up.css">
 </head>
 <body>
-  <form action="https://formsubmit.co/muritalaabdulghafar@gmail.com" method="POST">
-  <input type="hidden" name="_subject" value="New Gectech sign-up">
-  <input type="hidden" name="_template" value="table">
 <div class="signup">
   <div class="logo">
     <img src="images/Gectech logo.png" alt="">
@@ -19,19 +16,20 @@
   text-align: end;
   ">SIGN UP</label>
   </div>
+  <form id="start" data-mode="signup">
   <label>
-  <input required type="text" name="First name" placeholder="First Name">
-  <input type="text" name="Last name" placeholder="Last Name">
+  <input required type="text" name="first_name" placeholder="First Name">
+  <input type="text" name="last_name" placeholder="Last Name">
   </label>
   <div class="phone-no">
     <div>
-   <select name="Country code">
+   <select name="country_code">
     <option value="+234">+234</option>
     <option value="+233">+233</option>
     <option value="+1">+1</option>
     <option value="+45">+45</option>
    </select>
-    <input required type="tel" name="Phone number" placeholder="Phone-Number">
+    <input required type="tel" name="phone_number" placeholder="Phone-Number">
     </div>
     <div>
     <input required style="padding: 1.2em 20em 1.2em 10px;" type="email" name="email" placeholder="E-Mail">
@@ -42,11 +40,18 @@
       Sign Up
     </button>
     </div>
+  </form>
+  <p id="msg" role="status"></p>
+  <form id="verify" hidden>
+    <input class="code" name="code" required inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]{6,10}" placeholder="Enter code">
+    <button class="btn" type="submit">Verify</button>
+    <button class="resend" type="button" id="resend">Send a new code</button>
+  </form>
     <div class="forg">
     <p class="act">Already have an account?</p>
-    <a href="#" class="logi">Login here</a>
+    <a href="login.html" class="logi">Login here</a>
     </div>
 </div>
-</form>
+<script src="auth.js"></script>
 </body>
 </html>

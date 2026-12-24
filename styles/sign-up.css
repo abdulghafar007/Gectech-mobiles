@@ -124,3 +124,10 @@ img {
   .btn, .btn:hover { width: 100%; padding: 1.2em 1em; }
   .forg { flex-wrap: wrap; gap: 8px; }
 }
+
+[hidden] { display: none !important; }
+form { display: flex; flex-direction: column; gap: 20px; }
+.code { padding: 1.2em 10px; width: 100%; box-sizing: border-box; border: none; border-radius: 10px; font-size: 1rem; text-align: center; }
+.resend { align-self: center; background: none; border: none; color: rgb(3, 252, 15); cursor: pointer; font-size: 1rem; }
+button:disabled { opacity: 0.5; }
+#msg { color: white; margin: 0; }
